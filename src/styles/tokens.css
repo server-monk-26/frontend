@@ -1,0 +1,309 @@
+/* ============================================================
+   BillFlow Design Tokens
+   THE ONLY PLACE to change colors, fonts, spacing, shadows.
+   All other files consume these via var(--token-name).
+   ============================================================ */
+
+:root {
+
+  /* ── Brand Colors ─────────────────────────────────────── */
+  --color-brand-primary:       #2563EB;
+  --color-brand-primary-hover: #1D4ED8;
+  --color-brand-primary-light: #EFF6FF;
+  --color-brand-accent:        #0EA5E9;
+
+  /* ── Neutral Palette ──────────────────────────────────── */
+  --color-neutral-950: #0A0F1E;
+  --color-neutral-900: #111827;
+  --color-neutral-800: #1F2937;
+  --color-neutral-750: #263040;
+  --color-neutral-700: #374151;
+  --color-neutral-600: #4B5563;
+  --color-neutral-500: #6B7280;
+  --color-neutral-400: #9CA3AF;
+  --color-neutral-300: #D1D5DB;
+  --color-neutral-200: #E5E7EB;
+  --color-neutral-100: #F3F4F6;
+  --color-neutral-50:  #F9FAFB;
+  --color-white:       #FFFFFF;
+
+  /* ── Semantic Colors ──────────────────────────────────── */
+  --color-success:       #10B981;
+  --color-success-light: #D1FAE5;
+  --color-warning:       #F59E0B;
+  --color-warning-light: #FEF3C7;
+  --color-error:         #EF4444;
+  --color-error-dark:    #DC2626;
+  --color-error-light:   #FEE2E2;
+  --color-info:          #3B82F6;
+  --color-info-light:    #DBEAFE;
+
+  /* ── Status Badge Colors ──────────────────────────────── */
+  --color-status-active:       var(--color-success);
+  --color-status-active-bg:    var(--color-success-light);
+  --color-status-inactive:     var(--color-neutral-500);
+  --color-status-inactive-bg:  var(--color-neutral-200);
+  --color-status-suspended:    var(--color-error);
+  --color-status-suspended-bg: var(--color-error-light);
+  --color-status-trial:        var(--color-warning);
+  --color-status-trial-bg:     var(--color-warning-light);
+
+  /* ── Typography ───────────────────────────────────────── */
+  --font-family-base:    'DM Sans',  sans-serif;
+  --font-family-mono:    'DM Mono',  monospace;
+  --font-family-display: 'DM Sans',  sans-serif;
+
+  --font-size-xs:   0.75rem;
+  --font-size-sm:   0.875rem;
+  --font-size-base: 1rem;
+  --font-size-md:   1.125rem;
+  --font-size-lg:   1.25rem;
+  --font-size-xl:   1.5rem;
+  --font-size-2xl:  2rem;
+  --font-size-3xl:  2.5rem;
+
+  --font-weight-light:    300;
+  --font-weight-regular:  400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:     700;
+
+  --line-height-tight:   1.25;
+  --line-height-base:    1.5;
+  --line-height-relaxed: 1.75;
+
+  --letter-spacing-tight:  -0.025em;
+  --letter-spacing-base:    0;
+  --letter-spacing-wide:    0.05em;
+  --letter-spacing-wider:   0.1em;
+
+  /* ── Spacing Scale ────────────────────────────────────── */
+  --space-1:    0.25rem;
+  --space-1-5:  0.375rem;
+  --space-2:    0.5rem;
+  --space-3:    0.75rem;
+  --space-4:    1rem;
+  --space-5:    1.25rem;
+  --space-6:    1.5rem;
+  --space-8:    2rem;
+  --space-10:   2.5rem;
+  --space-12:   3rem;
+  --space-16:   4rem;
+  --space-20:   5rem;
+  --space-24:   6rem;
+
+  /* ── Border Radius ────────────────────────────────────── */
+  --radius-sm:   0.25rem;
+  --radius-md:   0.5rem;
+  --radius-lg:   0.75rem;
+  --radius-xl:   1rem;
+  --radius-full: 9999px;
+
+  /* ── Shadows ──────────────────────────────────────────── */
+  --shadow-xs:    0 1px 2px 0 rgba(0,0,0,0.05);
+  --shadow-sm:    0 1px 3px 0 rgba(0,0,0,0.1), 0 1px 2px -1px rgba(0,0,0,0.1);
+  --shadow-md:    0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -2px rgba(0,0,0,0.1);
+  --shadow-lg:    0 10px 15px -3px rgba(0,0,0,0.15), 0 4px 6px -4px rgba(0,0,0,0.1);
+  --shadow-xl:    0 20px 25px -5px rgba(0,0,0,0.2), 0 8px 10px -6px rgba(0,0,0,0.1);
+  --shadow-inset: inset 0 2px 4px 0 rgba(0,0,0,0.06);
+
+  /* ── Border ───────────────────────────────────────────── */
+  --border-width-thin:    1px;
+  --border-width-medium:  2px;
+  --border-color-default: var(--color-neutral-700);
+  --border-color-light:   var(--color-neutral-300);
+  --border-color-focus:   var(--color-brand-primary);
+  --border-color-error:   var(--color-error);
+
+  /* ── Transitions ──────────────────────────────────────── */
+  --transition-fast:   100ms ease;
+  --transition-base:   200ms ease;
+  --transition-slow:   350ms ease;
+  --transition-bounce: 200ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-Index Scale ────────────────────────────────────── */
+  --z-below:    -1;
+  --z-base:      0;
+  --z-raised:   10;
+  --z-dropdown: 100;
+  --z-sticky:   200;
+  --z-overlay:  300;
+  --z-modal:    400;
+  --z-toast:    500;
+
+  /* ── Layout Dimensions ────────────────────────────────── */
+  --navbar-height:     64px;
+  --sidebar-width:     240px;
+  --sidebar-collapsed: 64px;
+  --content-max-width: 1280px;
+  --modal-width-sm:    400px;
+  --modal-width-md:    560px;
+  --modal-width-lg:    720px;
+
+  /* ── Page-level semantic tokens (overridden per theme) ─── */
+  --page-bg:   var(--color-neutral-950);
+  --page-text: var(--color-white);
+
+  /* ── Component Tokens ─────────────────────────────────── */
+
+  /* Buttons */
+  --btn-height-sm:   32px;
+  --btn-height-md:   40px;
+  --btn-height-lg:   48px;
+  --btn-padding-x:   var(--space-4);
+  --btn-font-size:   var(--font-size-sm);
+  --btn-font-weight: var(--font-weight-semibold);
+  --btn-radius:      var(--radius-sm);
+
+  --btn-danger-hover-bg:         var(--color-error-dark);
+  --btn-ghost-color:             var(--color-brand-accent);
+  --btn-ghost-hover-bg:          var(--color-neutral-800);
+  --btn-secondary-color:         var(--color-neutral-300);
+  --btn-secondary-border:        var(--color-neutral-700);
+  --btn-secondary-hover-bg:      var(--color-neutral-800);
+  --btn-secondary-hover-border:  var(--color-neutral-500);
+
+  /* Inputs */
+  --input-height:       40px;
+  --input-padding-x:    var(--space-3);
+  --input-font-size:    var(--font-size-sm);
+  --input-bg:           var(--color-neutral-800);
+  --input-border:       var(--color-neutral-700);
+  --input-border-focus: var(--color-brand-primary);
+  --input-text:         var(--color-white);
+  --input-placeholder:  var(--color-neutral-500);
+  --input-radius:       var(--radius-sm);
+
+  /* Labels */
+  --label-text: var(--color-neutral-300);
+
+  /* Form dividers */
+  --form-divider: var(--color-neutral-700);
+
+  /* Table */
+  --table-header-bg:    var(--color-neutral-900);
+  --table-header-text:  var(--color-neutral-400);
+  --table-row-bg:       var(--color-neutral-800);
+  --table-row-hover-bg: var(--color-neutral-700);
+  --table-border:       var(--color-neutral-700);
+  --table-font-size:    var(--font-size-sm);
+
+  /* Sidebar */
+  --sidebar-bg:               var(--color-neutral-900);
+  --sidebar-item-text:        var(--color-neutral-400);
+  --sidebar-item-hover-bg:    var(--color-neutral-800);
+  --sidebar-item-active-bg:   var(--color-brand-primary);
+  --sidebar-item-active-text: var(--color-white);
+
+  /* Navbar */
+  --navbar-bg:     var(--color-neutral-900);
+  --navbar-border: var(--color-neutral-700);
+  --navbar-text:   var(--color-neutral-300);
+
+  /* Card */
+  --card-bg:      var(--color-neutral-800);
+  --card-border:  var(--color-neutral-700);
+  --card-radius:  var(--radius-lg);
+  --card-padding: var(--space-6);
+
+  /* Modal */
+  --modal-overlay-bg:       rgba(10, 15, 30, 0.78);
+  --modal-bg:               var(--color-neutral-800);
+  --modal-border:           var(--color-neutral-700);
+  --modal-title-text:       var(--color-white);
+  --modal-close-color:      var(--color-neutral-400);
+  --modal-close-hover-bg:   var(--color-neutral-700);
+  --modal-close-hover-text: var(--color-white);
+
+  /* Badge / Status */
+  --badge-font-size:      var(--font-size-xs);
+  --badge-font-weight:    var(--font-weight-semibold);
+  --badge-padding:        var(--space-1) var(--space-2);
+  --badge-radius:         var(--radius-full);
+  --badge-letter-spacing: var(--letter-spacing-wide);
+
+  /* Toast / Notification */
+  --toast-bg:           var(--color-neutral-800);
+  --toast-border:       var(--color-neutral-700);
+  --toast-radius:       var(--radius-md);
+  --toast-shadow:       var(--shadow-xl);
+  --toast-message-text: var(--color-neutral-300);
+
+  /* Scrollbar */
+  --scrollbar-track:       var(--color-neutral-900);
+  --scrollbar-thumb:       var(--color-neutral-600);
+  --scrollbar-thumb-hover: var(--color-neutral-500);
+}
+
+/* ============================================================
+   Light theme overrides — applied via data-theme="light" on <html>
+   ============================================================ */
+[data-theme="light"] {
+
+  /* ── Page level ───────────────────────────────────────── */
+  --page-bg:   var(--color-neutral-50);
+  --page-text: var(--color-neutral-900);
+
+  /* ── Borders ──────────────────────────────────────────── */
+  --border-color-default: var(--color-neutral-300);
+
+  /* ── Navbar ───────────────────────────────────────────── */
+  --navbar-bg:     var(--color-white);
+  --navbar-border: var(--color-neutral-200);
+  --navbar-text:   var(--color-neutral-600);
+
+  /* ── Sidebar ──────────────────────────────────────────── */
+  --sidebar-bg:            var(--color-white);
+  --sidebar-item-text:     var(--color-neutral-600);
+  --sidebar-item-hover-bg: var(--color-neutral-100);
+
+  /* ── Card ─────────────────────────────────────────────── */
+  --card-bg:     var(--color-white);
+  --card-border: var(--color-neutral-200);
+
+  /* ── Table ────────────────────────────────────────────── */
+  --table-header-bg:    var(--color-neutral-100);
+  --table-header-text:  var(--color-neutral-600);
+  --table-row-bg:       var(--color-white);
+  --table-row-hover-bg: var(--color-neutral-50);
+  --table-border:       var(--color-neutral-200);
+
+  /* ── Inputs ───────────────────────────────────────────── */
+  --input-bg:          var(--color-white);
+  --input-border:      var(--color-neutral-300);
+  --input-text:        var(--color-neutral-900);
+  --input-placeholder: var(--color-neutral-400);
+
+  /* ── Labels ───────────────────────────────────────────── */
+  --label-text: var(--color-neutral-600);
+
+  /* ── Form dividers ────────────────────────────────────── */
+  --form-divider: var(--color-neutral-200);
+
+  /* ── Modal ────────────────────────────────────────────── */
+  --modal-overlay-bg:       rgba(15, 23, 42, 0.45);
+  --modal-bg:               var(--color-white);
+  --modal-border:           var(--color-neutral-200);
+  --modal-title-text:       var(--color-neutral-900);
+  --modal-close-color:      var(--color-neutral-500);
+  --modal-close-hover-bg:   var(--color-neutral-100);
+  --modal-close-hover-text: var(--color-neutral-900);
+
+  /* ── Buttons ──────────────────────────────────────────── */
+  --btn-ghost-color:             var(--color-brand-primary);
+  --btn-ghost-hover-bg:          var(--color-neutral-100);
+  --btn-secondary-color:         var(--color-neutral-700);
+  --btn-secondary-border:        var(--color-neutral-300);
+  --btn-secondary-hover-bg:      var(--color-neutral-100);
+  --btn-secondary-hover-border:  var(--color-neutral-400);
+
+  /* ── Toast ────────────────────────────────────────────── */
+  --toast-bg:           var(--color-white);
+  --toast-border:       var(--color-neutral-200);
+  --toast-message-text: var(--color-neutral-700);
+
+  /* ── Scrollbar ────────────────────────────────────────── */
+  --scrollbar-track:       var(--color-neutral-100);
+  --scrollbar-thumb:       var(--color-neutral-400);
+  --scrollbar-thumb-hover: var(--color-neutral-500);
+}

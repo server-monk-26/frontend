@@ -1,0 +1,74 @@
+.form {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-4);
+}
+
+.docTypeLabel {
+  font-size:      var(--font-size-base);
+  font-weight:    var(--font-weight-semibold);
+  color:          var(--page-text);
+  padding-bottom: var(--space-3);
+  border-bottom:  var(--border-width-thin) solid var(--form-divider);
+}
+
+.row3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--space-4);
+}
+
+@media (max-width: 520px) {
+  .row3 { grid-template-columns: 1fr; }
+}
+
+.textareaWrapper {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-1);
+}
+
+.label {
+  font-size:   var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color:       var(--label-text);
+}
+
+.optional {
+  font-weight: var(--font-weight-regular);
+  color:       var(--color-neutral-600);
+}
+
+.textarea {
+  padding:       var(--space-3);
+  background:    var(--input-bg);
+  border:        var(--border-width-thin) solid var(--input-border);
+  border-radius: var(--input-radius);
+  color:         var(--input-text);
+  font-size:     var(--input-font-size);
+  font-family:   var(--font-family-base);
+  resize:        vertical;
+  min-height:    72px;
+  transition:    border-color var(--transition-fast);
+}
+
+.textarea::placeholder { color: var(--input-placeholder); }
+
+.textarea:focus {
+  outline:      none;
+  border-color: var(--input-border-focus);
+  box-shadow:   0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.errorText {
+  font-size: var(--font-size-xs);
+  color:     var(--color-error);
+}
+
+.actions {
+  display:         flex;
+  justify-content: flex-end;
+  gap:             var(--space-3);
+  padding-top:     var(--space-2);
+  border-top:      var(--border-width-thin) solid var(--form-divider);
+}

@@ -1,0 +1,52 @@
+.shell {
+  min-height:      100vh;
+  display:         flex;
+  flex-direction:  column;
+  align-items:     center;
+  justify-content: center;
+  gap:             var(--space-6);
+  padding:         var(--space-8);
+  background:      var(--color-neutral-950);
+}
+
+.brand {
+  display:     flex;
+  align-items: center;
+  gap:         var(--space-3);
+}
+
+.brandMark {
+  display:         inline-flex;
+  align-items:     center;
+  justify-content: center;
+  width:           40px;
+  height:          40px;
+  background:      var(--color-brand-primary);
+  color:           var(--color-white);
+  font-size:       var(--font-size-sm);
+  font-weight:     var(--font-weight-bold);
+  border-radius:   var(--radius-sm);
+  letter-spacing:  var(--letter-spacing-wide);
+}
+
+.brandName {
+  font-size:      var(--font-size-xl);
+  font-weight:    var(--font-weight-bold);
+  color:          var(--color-white);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+.card {
+  width:         100%;
+  max-width:     440px;
+  background:    var(--color-neutral-900);
+  border:        var(--border-width-thin) solid var(--color-neutral-700);
+  border-radius: var(--radius-lg);
+  padding:       var(--space-8);
+  box-shadow:    var(--shadow-xl);
+}
+
+.footer {
+  font-size: var(--font-size-xs);
+  color:     var(--color-neutral-600);
+}

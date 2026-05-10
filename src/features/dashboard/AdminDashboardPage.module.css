@@ -1,0 +1,16 @@
+.wrapper {
+  padding: var(--space-8);
+}
+
+.title {
+  font-size:   var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  color:       var(--color-neutral-900);
+  margin:      0 0 var(--space-2);
+}
+
+.subtitle {
+  font-size: var(--font-size-sm);
+  color:     var(--color-neutral-500);
+  margin:    0;
+}

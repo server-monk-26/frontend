@@ -1,0 +1,125 @@
+/* ── Step wrapper ─────────────────────────────────────────── */
+.step {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-6);
+}
+
+.stepHeader {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-1);
+}
+
+.stepTitle {
+  font-size:      var(--font-size-lg);
+  font-weight:    var(--font-weight-semibold);
+  color:          var(--page-text);
+  letter-spacing: var(--letter-spacing-tight);
+  margin:         0;
+}
+
+.stepDesc {
+  font-size:   var(--font-size-sm);
+  color:       var(--color-neutral-500);
+  line-height: var(--line-height-relaxed);
+  margin:      0;
+}
+
+/* ── Table ────────────────────────────────────────────────── */
+.tableWrapper {
+  overflow-x: auto;
+  border:     var(--border-width-thin) solid var(--card-border);
+  border-radius: var(--radius-md);
+}
+
+.table {
+  width:           100%;
+  border-collapse: collapse;
+  font-size:       var(--font-size-sm);
+}
+
+.th {
+  padding:          var(--space-3) var(--space-4);
+  text-align:       left;
+  font-size:        var(--font-size-xs);
+  font-weight:      var(--font-weight-semibold);
+  color:            var(--color-neutral-500);
+  text-transform:   uppercase;
+  letter-spacing:   var(--letter-spacing-wide);
+  background:       var(--table-header-bg, var(--color-neutral-800));
+  border-bottom:    var(--border-width-thin) solid var(--card-border);
+  white-space:      nowrap;
+}
+
+.tr {
+  border-bottom: var(--border-width-thin) solid var(--card-border);
+}
+.tr:last-child {
+  border-bottom: none;
+}
+.tr:hover {
+  background: var(--table-row-hover-bg);
+}
+
+.td {
+  padding:        var(--space-3) var(--space-4);
+  vertical-align: middle;
+}
+
+.docTypeLabel {
+  font-weight: var(--font-weight-medium);
+  color:       var(--page-text);
+  white-space: nowrap;
+}
+
+/* ── Inline inputs ────────────────────────────────────────── */
+.cellInput {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-1);
+}
+
+.input {
+  width:         100%;
+  background:    var(--input-bg);
+  border:        var(--border-width-thin) solid var(--input-border);
+  border-radius: var(--radius-sm);
+  color:         var(--input-text);
+  font-size:     var(--font-size-sm);
+  padding:       var(--space-1-5) var(--space-2);
+  outline:       none;
+  transition:    border-color var(--transition-base);
+}
+.input:focus {
+  border-color: var(--color-brand-primary);
+}
+.input::placeholder {
+  color: var(--input-placeholder);
+}
+
+.inputNum {
+  max-width: 90px;
+}
+
+.inputError {
+  border-color: var(--color-error);
+}
+
+.cellError {
+  font-size: var(--font-size-xs);
+  color:     var(--color-error);
+}
+
+/* ── Actions row ─────────────────────────────────────────── */
+.actions {
+  display:     flex;
+  gap:         var(--space-3);
+  align-items: center;
+  flex-wrap:   wrap;
+}
+.actions > *:last-child {
+  margin-left: auto;
+}
+
+/* Table tokens already handle light mode — no overrides needed */

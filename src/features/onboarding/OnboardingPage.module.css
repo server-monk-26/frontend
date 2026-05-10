@@ -1,0 +1,196 @@
+/* ── Full-page wrapper ────────────────────────────────────── */
+.page {
+  min-height:      100vh;
+  background:      var(--page-bg);
+  display:         flex;
+  flex-direction:  column;
+  align-items:     center;
+  padding:         var(--space-8) var(--space-4) var(--space-12);
+}
+
+.loadingScreen {
+  min-height:      100vh;
+  display:         flex;
+  flex-direction:  column;
+  align-items:     center;
+  justify-content: center;
+  gap:             var(--space-4);
+  background:      var(--page-bg);
+}
+
+.spinner {
+  width:         36px;
+  height:        36px;
+  border:        3px solid var(--color-neutral-700);
+  border-top:    3px solid var(--color-brand-primary);
+  border-radius: 50%;
+  animation:     spin 0.8s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.loadingText {
+  font-size: var(--font-size-sm);
+  color:     var(--color-neutral-500);
+}
+
+/* ── Brand ────────────────────────────────────────────────── */
+.brand {
+  display:     flex;
+  align-items: center;
+  gap:         var(--space-3);
+  margin-bottom: var(--space-10);
+}
+
+.brandMark {
+  display:         inline-flex;
+  align-items:     center;
+  justify-content: center;
+  width:           36px;
+  height:          36px;
+  background:      var(--color-brand-primary);
+  color:           var(--color-white);
+  font-size:       var(--font-size-xs);
+  font-weight:     var(--font-weight-bold);
+  border-radius:   var(--radius-sm);
+  letter-spacing:  var(--letter-spacing-wide);
+}
+
+.brandName {
+  font-size:      var(--font-size-lg);
+  font-weight:    var(--font-weight-semibold);
+  color:          var(--page-text);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+/* ── Content container ────────────────────────────────────── */
+.container {
+  width:     100%;
+  max-width: 720px;
+  display:   flex;
+  flex-direction: column;
+  gap:       var(--space-8);
+}
+
+/* ── Heading ──────────────────────────────────────────────── */
+.heading {
+  text-align: center;
+}
+
+.title {
+  font-size:      var(--font-size-xl);
+  font-weight:    var(--font-weight-semibold);
+  color:          var(--page-text);
+  letter-spacing: var(--letter-spacing-tight);
+  margin-bottom:  var(--space-2);
+}
+
+.subtitle {
+  font-size: var(--font-size-sm);
+  color:     var(--color-neutral-500);
+  max-width: 520px;
+  margin:    0 auto;
+  line-height: var(--line-height-relaxed);
+}
+
+/* ── Step indicator ───────────────────────────────────────── */
+.stepIndicator {
+  display:     flex;
+  align-items: center;
+  justify-content: center;
+  gap:         0;
+}
+
+.stepItem {
+  display:     flex;
+  align-items: center;
+  gap:         0;
+}
+
+.stepDot {
+  display:         inline-flex;
+  align-items:     center;
+  justify-content: center;
+  width:           36px;
+  height:          36px;
+  border-radius:   var(--radius-full);
+  border:          2px solid var(--color-neutral-700);
+  background:      var(--card-bg);
+  color:           var(--color-neutral-500);
+  font-size:       var(--font-size-sm);
+  font-weight:     var(--font-weight-semibold);
+  flex-shrink:     0;
+  transition:      all var(--transition-base);
+}
+
+.stepActive {
+  border-color: var(--color-brand-primary);
+  background:   var(--color-brand-primary);
+  color:        var(--color-white);
+}
+
+.stepDone {
+  border-color: var(--color-success);
+  background:   var(--color-success);
+  color:        var(--color-white);
+}
+
+.stepLine {
+  width:      80px;
+  height:     2px;
+  background: var(--color-neutral-700);
+  transition: background var(--transition-base);
+}
+
+.stepLineDone {
+  background: var(--color-success);
+}
+
+.stepLabel {
+  position:   absolute;
+  font-size:  0;    /* hidden — shown via tooltip on hover or just omitted */
+}
+
+/* Show labels below dots on wider screens */
+@media (min-width: 480px) {
+  .stepItem {
+    position: relative;
+  }
+  .stepLabel {
+    position:   static;
+    font-size:  var(--font-size-xs);
+    color:      var(--color-neutral-500);
+    white-space: nowrap;
+    margin-top: var(--space-2);
+    /* Lay out below via column direction */
+  }
+  .stepItem {
+    flex-direction: column;
+    align-items:    center;
+  }
+  .stepLine {
+    /* line needs to be positioned between dots, not inside column */
+    margin-top: -20px;   /* pull line up to dot level */
+    align-self: flex-start;
+    margin-left: 36px;
+  }
+}
+
+.stepLabelActive {
+  color:       var(--color-brand-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* ── Card ─────────────────────────────────────────────────── */
+.card {
+  background:    var(--card-bg);
+  border:        var(--border-width-thin) solid var(--card-border);
+  border-radius: var(--card-radius);
+  padding:       var(--space-8);
+}
+
+.hint {
+  text-align:  center;
+  font-size:   var(--font-size-xs);
+  color:       var(--color-neutral-600);
+}

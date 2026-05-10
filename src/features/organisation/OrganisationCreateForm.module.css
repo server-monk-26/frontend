@@ -1,0 +1,136 @@
+.form {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-4);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+@media (max-width: 640px) {
+  .row2 { grid-template-columns: 1fr; }
+}
+
+.selectWrapper {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-1);
+}
+
+.selectLabel {
+  font-size:   var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color:        var(--color-neutral-300);
+}
+
+.select {
+  height:        var(--input-height);
+  padding:       0 var(--input-padding-x);
+  background:    var(--input-bg);
+  border:        var(--border-width-thin) solid var(--input-border);
+  border-radius: var(--input-radius);
+  color:         var(--input-text);
+  font-size:     var(--input-font-size);
+  font-family:   var(--font-family-base);
+  cursor:        pointer;
+  width:         100%;
+}
+
+.select:focus {
+  outline:      none;
+  border-color: var(--input-border-focus);
+  box-shadow:   0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.selectError { border-color: var(--border-color-error); }
+
+.errorText {
+  font-size: var(--font-size-xs);
+  color:     var(--color-error);
+}
+
+.actions {
+  display:         flex;
+  justify-content: flex-end;
+  padding-top:     var(--space-2);
+}
+
+/* Success state */
+.successWrapper {
+  display:        flex;
+  flex-direction: column;
+  align-items:    center;
+  gap:            var(--space-4);
+  text-align:     center;
+}
+
+.successIcon {
+  display:         inline-flex;
+  align-items:     center;
+  justify-content: center;
+  width:           56px;
+  height:          56px;
+  border-radius:   var(--radius-full);
+  background:      var(--color-success-light);
+  color:           var(--color-success);
+  font-size:       var(--font-size-xl);
+  font-weight:     var(--font-weight-bold);
+}
+
+.successTitle {
+  font-size:   var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color:       var(--color-white);
+}
+
+.successSubtitle {
+  font-size:  var(--font-size-sm);
+  color:      var(--color-neutral-400);
+  max-width:  400px;
+  text-align: center;
+}
+
+.credCard {
+  width:         100%;
+  background:    var(--color-neutral-900);
+  border:        var(--border-width-thin) solid var(--color-neutral-700);
+  border-radius: var(--radius-md);
+  padding:       var(--space-4);
+  display:       flex;
+  flex-direction: column;
+  gap:           var(--space-3);
+  text-align:    left;
+}
+
+.credRow {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+  gap:             var(--space-4);
+}
+
+.credLabel {
+  font-size:   var(--font-size-xs);
+  color:       var(--color-neutral-500);
+  font-weight: var(--font-weight-medium);
+  flex-shrink: 0;
+}
+
+.credValue {
+  font-family:  var(--font-family-mono);
+  font-size:    var(--font-size-sm);
+  color:        var(--color-white);
+  background:   var(--color-neutral-800);
+  padding:      var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  word-break:   break-all;
+}

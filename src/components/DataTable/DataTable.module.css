@@ -1,0 +1,58 @@
+.wrapper {
+  position:      relative;
+  width:         100%;
+  overflow-x:    auto;
+  border:        var(--border-width-thin) solid var(--table-border);
+  border-radius: var(--radius-md);
+}
+
+.loadingOverlay {
+  position:         absolute;
+  inset:            0;
+  display:          flex;
+  align-items:      center;
+  justify-content:  center;
+  background:       rgba(17, 24, 39, 0.6);
+  z-index:          var(--z-raised);
+  border-radius:    var(--radius-md);
+}
+
+.table {
+  width:           100%;
+  border-collapse: collapse;
+  font-size:       var(--table-font-size);
+}
+
+.thead { background: var(--table-header-bg); }
+
+.th {
+  padding:        var(--space-3) var(--space-4);
+  text-align:     left;
+  font-size:      var(--font-size-xs);
+  font-weight:    var(--font-weight-semibold);
+  color:          var(--table-header-text);
+  letter-spacing: var(--letter-spacing-wide);
+  text-transform: uppercase;
+  white-space:    nowrap;
+  border-bottom:  var(--border-width-thin) solid var(--table-border);
+}
+
+.tr {
+  background:  var(--table-row-bg);
+  transition:  background var(--transition-fast);
+  border-bottom: var(--border-width-thin) solid var(--table-border);
+}
+
+.tr:last-child { border-bottom: none; }
+
+.tr:hover { background: var(--table-row-hover-bg); }
+
+.td {
+  padding:    var(--space-3) var(--space-4);
+  color:      var(--color-neutral-300);
+  vertical-align: middle;
+}
+
+.emptyCell {
+  padding: 0;
+}

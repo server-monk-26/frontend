@@ -1,0 +1,81 @@
+.form {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-3);
+}
+
+.sectionLabel {
+  font-size:      var(--font-size-xs);
+  font-weight:    var(--font-weight-semibold);
+  color:          var(--color-neutral-500);
+  letter-spacing: var(--letter-spacing-wider);
+  text-transform: uppercase;
+  padding-bottom: var(--space-2);
+  border-bottom:  var(--border-width-thin) solid var(--form-divider);
+  margin-top:     var(--space-1);
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.row3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--space-3);
+}
+
+@media (max-width: 640px) {
+  .row2, .row3 { grid-template-columns: 1fr; }
+}
+
+/* Select field */
+.selectWrapper {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-1);
+}
+
+.selectLabel {
+  font-size:   var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color:       var(--label-text);
+}
+
+.select {
+  height:        var(--input-height);
+  padding:       0 var(--input-padding-x);
+  background:    var(--input-bg);
+  border:        var(--border-width-thin) solid var(--input-border);
+  border-radius: var(--input-radius);
+  color:         var(--input-text);
+  font-size:     var(--input-font-size);
+  font-family:   var(--font-family-base);
+  cursor:        pointer;
+  width:         100%;
+  transition:    border-color var(--transition-fast);
+}
+
+.select:focus {
+  outline:      none;
+  border-color: var(--input-border-focus);
+  box-shadow:   0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.selectError  { border-color: var(--border-color-error); }
+
+.errorText {
+  font-size: var(--font-size-xs);
+  color:     var(--color-error);
+}
+
+.actions {
+  display:         flex;
+  justify-content: flex-end;
+  gap:             var(--space-3);
+  padding-top:     var(--space-3);
+  border-top:      var(--border-width-thin) solid var(--form-divider);
+  margin-top:      var(--space-1);
+}

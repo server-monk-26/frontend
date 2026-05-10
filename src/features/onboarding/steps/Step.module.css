@@ -1,0 +1,41 @@
+/* ── Shared step wrapper ─────────────────────────────────── */
+.step {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-6);
+}
+
+.stepHeader {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-1);
+}
+
+.stepTitle {
+  font-size:      var(--font-size-lg);
+  font-weight:    var(--font-weight-semibold);
+  color:          var(--page-text);
+  letter-spacing: var(--letter-spacing-tight);
+  margin:         0;
+}
+
+.stepDesc {
+  font-size:   var(--font-size-sm);
+  color:       var(--color-neutral-500);
+  line-height: var(--line-height-relaxed);
+  margin:      0;
+}
+
+/* ── Back link ───────────────────────────────────────────── */
+.backLink {
+  all:         unset;
+  cursor:      pointer;
+  font-size:   var(--font-size-sm);
+  color:       var(--color-neutral-500);
+  transition:  color var(--transition-base);
+  align-self:  flex-start;
+  margin-top:  var(--space-1);
+}
+.backLink:hover {
+  color: var(--page-text);
+}

@@ -1,0 +1,158 @@
+.page {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-6);
+  max-width:      var(--content-max-width);
+}
+
+.loadingWrapper {
+  display:         flex;
+  align-items:     center;
+  justify-content: center;
+  padding:         var(--space-16);
+}
+
+.loadingText {
+  color:     var(--color-neutral-500);
+  font-size: var(--font-size-sm);
+}
+
+.backBtn {
+  display:     inline-flex;
+  align-items: center;
+  gap:         var(--space-2);
+  font-size:   var(--font-size-sm);
+  color:       var(--color-brand-accent);
+  background:  none;
+  border:      none;
+  cursor:      pointer;
+  padding:     0;
+  width:       fit-content;
+  transition:  color var(--transition-fast);
+}
+
+.backBtn:hover { color: var(--color-brand-primary); }
+
+.header {
+  display:         flex;
+  align-items:     flex-start;
+  justify-content: space-between;
+}
+
+.title {
+  font-size:      var(--font-size-xl);
+  font-weight:    var(--font-weight-semibold);
+  color:          var(--page-text);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+.meta {
+  display:     flex;
+  align-items: center;
+  gap:         var(--space-2);
+  font-size:   var(--font-size-sm);
+  color:       var(--color-neutral-500);
+  margin-top:  var(--space-1);
+}
+
+/* ── Cards Grid ───────────────────────────────────────────── */
+.grid {
+  display:               grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:                   var(--space-5);
+}
+
+@media (max-width: 960px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+.card {
+  background:    var(--card-bg);
+  border:        var(--border-width-thin) solid var(--card-border);
+  border-radius: var(--card-radius);
+  padding:       var(--space-5);
+  display:       flex;
+  flex-direction: column;
+  gap:           var(--space-4);
+  transition:    border-color var(--transition-fast);
+}
+
+.card:hover { border-color: var(--color-neutral-600); }
+
+.cardHeader {
+  display:         flex;
+  align-items:     center;
+  justify-content: space-between;
+}
+
+.docType {
+  font-size:   var(--font-size-base);
+  font-weight: var(--font-weight-semibold);
+  color:       var(--page-text);
+}
+
+.prefixBadge {
+  font-family:   var(--font-family-mono);
+  font-size:     var(--font-size-xs);
+  font-weight:   var(--font-weight-semibold);
+  color:         var(--color-brand-accent);
+  background:    var(--color-neutral-900);
+  padding:       var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  border:        var(--border-width-thin) solid var(--color-neutral-700);
+}
+
+.cardBody {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3);
+}
+
+.stat {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-1);
+}
+
+.statLabel {
+  font-size:   var(--font-size-xs);
+  color:       var(--color-neutral-500);
+  font-weight: var(--font-weight-medium);
+}
+
+.statValue {
+  font-size:   var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color:       var(--page-text);
+}
+
+.cardExtras {
+  display:        flex;
+  flex-direction: column;
+  gap:            var(--space-2);
+  padding-top:    var(--space-3);
+  border-top:     var(--border-width-thin) solid var(--color-neutral-700);
+}
+
+.extraItem {
+  font-size:  var(--font-size-xs);
+  color:      var(--color-neutral-400);
+  overflow:   hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.extraLabel {
+  font-weight: var(--font-weight-medium);
+  color:       var(--color-neutral-500);
+}
+
+.cardFooter {
+  display:         flex;
+  justify-content: flex-end;
+  margin-top:      auto;
+}
